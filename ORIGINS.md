@@ -91,3 +91,7 @@ there is no second complete candidate.
 - Whether the Harivamsa (the epic's appendix) is in or out
   (recommendation: out of the founding scope, logged as the
   epic's own appendix, as the critical edition treats it).
+
+## 6. The grouping this book lives in — Smriti — the itihasa shelf
+
+The Mahabharata is smriti (remembered tradition), on the itihasa ('so it was') shelf with the Ramayana, under shruti's authority and claiming a fifth-Veda status of its own. Its internal grouping is the 18 parvans; the Harivamsa is its appendix. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
