@@ -32,8 +32,8 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Translation base — Ganguli (1883–1896) recommended (the only complete English)
-- Scale policy — whole text, parva by parva (recommended) vs a defined abridgement; the program's largest commitment
-- Harivamsa — out of founding scope (recommended)
+- Base: **Ganguli (1883–1896)** — the only complete English
+- Scale: **the whole text, parva by parva**
+- Harivamsa: **out** of founding scope
