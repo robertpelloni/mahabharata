@@ -1,39 +1,27 @@
-# mahabharata
+# mahabharata — The Holier Mahabharata (on completion)
 
-The Mahabharata carried through the bible2 → 2.5 → 3 → 4 generations (parva movements as units) — the ladder's largest text — to be released on completion as *The Holier Mahabharata*.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. The full dossier is `ORIGINS.md`; its DECISIONS
+record governs.*
 
-**Tradition:** Hinduism (smriti) · **Status: STAGED, Dec 20, 2026** —
-origins + project definition only. Generation runs (the
-2 / 2.5 / 3 / 4 production) are **on hold** under Robert's
-Dec 20, 2026 direction until he lifts the hold for this program
-and the rulings below are landed.
+The Mahabharata — roughly three times the Bible's bulk — carried through the bible2 method parva by parva, reduced to the shared primitive registry, rewritten in plain language.
 
-## Contents
+## Status: STAGED — generation not begun
 
-- `ORIGINS.md` — the founding dossier: the book's origin,
-  original language(s) and earliest witnesses, public-domain
-  translation candidates of record, the base-text ruling
-  Robert owes, and how the book enters the process.
-- `BUILDER-PROMPT.md` — the canonical builder prompt (v3) with
-  this project's appendix.
-- `prompts.txt` — the canonical builder prompt v3, byte-identical
-  (13,446 B, SHA-256 33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340).
+- **Base text (DECIDED Dec 20, 2026):** Kisari Mohan Ganguli's translation; the whole text, parva by parva; the Harivamsa is out of scope.
+- **Slot:** the giants (final group) in the holy-books ladder order
+  (Quran → short canons → bible4 → bible5 → bible2.5 →
+  mid shelf → Homer → giants). Nothing generates until
+  the slot arrives.
+- On completion the work is released and published in
+  full (robertpelloni.com), never ahead of completion.
+  Its own 2.5 → 3 → 4 generations follow on the family
+  pattern (registered Dec 21, 2026).
+- Print editions are on HOLD until revenue/lift.
 
-## The process (when the hold lifts)
+See `ORIGINS.md` (sources, structure, groupings, the
+DECISIONS record) and `BUILDER-PROMPT.md` (the canonical
+builder prompt v3 with this project's appendix).
 
-The bible2 method, unchanged: one folder per unit, five sections
-per unit — (1) source range, (2) reduction to the primitive
-registry, (3) rewrite built only from the reduction,
-(4) disagreements / tensions kept as data, never harmonized,
-(5) new primitives proposed. The 2.5 generation adds the trivia
-layer (the argued-over passages) at the 1,000× register; the 3
-generation combines with the NNT apparatus at 10,000×; the 4
-generation follows bible4's rule. Fidelity firewall throughout:
-base-text quotations and §3 rewrites keep their disciplined
-form; intensification lives in framing and commentary only.
-
-## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
-
-- Base: **Ganguli (1883–1896)** — the only complete English
-- Scale: **the whole text, parva by parva**
-- Harivamsa: **out** of founding scope
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
